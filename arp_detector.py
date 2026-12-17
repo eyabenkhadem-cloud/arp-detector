@@ -52,5 +52,7 @@ if __name__ == "__main__":
     LOG_PATH = args.log
     os.makedirs(os.path.dirname(LOG_PATH), exist_ok=True)
 
+    print("=== ARP Spoofing Detector ===")
+    print("Auteur: Eya Belkhadem - 3eme IRS1 (monome)")
     print(f"Sniffing ARP... Ctrl+C to stop. iface={args.iface or 'default'} log={LOG_PATH}")
     sniff(filter="arp", iface=args.iface, prn=process_packet, store=0)
